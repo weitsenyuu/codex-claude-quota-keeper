@@ -53,7 +53,13 @@ Share this repository URL with your local coding agent and ask:
 
 > Read the Quota Keeper skill, check my installed CLI versions, and show me my remaining quota. Do not enable automatic wake or install a background service unless I ask.
 
-The repository follows the [Agent Skills specification](https://agentskills.io/specification). Cross-platform installer instructions are pending the live reset checks. For now, you can copy the self-contained `skills/quota-keeper/` directory into a compatible agent's skills directory. Installing a Skill does **not** automatically launch a service.
+The repository follows the [Agent Skills specification](https://agentskills.io/specification). Install with the [skills CLI](https://skills.sh/docs/cli) (Node.js required by the installer):
+
+```bash
+npx skills add weitsenyuu/codex-claude-quota-keeper
+```
+
+Choose your agent and installation scope. To inspect the available skill without installing it, append `--list`. You can also copy the self-contained `skills/quota-keeper/` directory into a compatible agent's skills directory. Installing a Skill does **not** automatically launch a service. The [skills.sh leaderboard](https://skills.sh/docs/faq) indexes skills based on actual user installations; an install command is not a guarantee of listing.
 
 ## Optional wake (preview)
 

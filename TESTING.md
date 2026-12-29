@@ -6,4 +6,7 @@
 - Skill frontmatter passed the local Codex skill validator.
 - Non-interactive CLI probe: status returns parseable JSON and exit 0; invalid subcommand returns exit 2.
 
-Not validated end to end in this public draft: real reset followed by auto-wake, Claude automatic wake after a real reset, installation from a public URL, Linux/Windows, and long-running unattended scheduling. No production service was changed, installed or started by these tests.
+- Public repository discovery verified using `skills@1.13.1 add ... --list` with telemetry disabled: one skill discovered, exit 0, no installation or model calls.
+- Separate, existing local quota keeper observed a Codex reset followed by an already-active window (no additional wake), and one Claude idle reset followed by a successful wake and a new five-hour reset time on 2026-12-29. This is evidence from the original implementation, not an end-to-end wake test of this standalone preview.
+
+Not validated end to end in this public draft: real reset followed by auto-wake, Claude automatic wake after a real reset, actual installation from a public URL, Linux/Windows, and long-running unattended scheduling. No production service was changed, installed or started by these tests.
