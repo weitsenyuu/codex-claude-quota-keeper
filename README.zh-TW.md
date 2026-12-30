@@ -1,6 +1,6 @@
 # Codex 與 Claude Code 額度監控｜Quota Keeper
 
-[English README](README.md)
+[**看介紹網站**](https://weitsenyuu.github.io/codex-claude-quota-keeper/) · [English README](README.md)
 
 讓 Codex / Claude Code 的訂閱額度不再只能靠手動查看。這是獨立的 CLI 與 Agent Skill 預覽版。
 

@@ -2,7 +2,7 @@
 
 **Track AI coding usage limits and automatically start fresh subscription windows.**
 
-[繁體中文](README.zh-TW.md) · Python CLI · Agent Skill · MIT
+[**See how it works**](https://weitsenyuu.github.io/codex-claude-quota-keeper/?lang=en) · [繁體中文](README.zh-TW.md) · Python CLI · Agent Skill · MIT
 
 Quota Keeper monitors the 5-hour and weekly rate limits of OpenAI Codex and Claude Code, detects possible unexpected resets, and optionally sends one small request to start a new usage window. It runs locally, with no dashboard, additional dependencies, credential collection or API key setup.
 
