@@ -2,6 +2,8 @@
 
 [**看介紹網站**](https://weitsenyuu.github.io/codex-claude-quota-keeper/) · [English README](README.md)
 
+[![示意動畫：先看兩家的 5 小時和一週用量，接著原定 14:00 的重置在 11:20 提前發生，工具標出可能提前重置。](docs/demo.zh-TW.gif)](https://weitsenyuu.github.io/codex-claude-quota-keeper/)
+
 讓 Codex / Claude Code 的訂閱額度不再只能靠手動查看。這是獨立的 CLI 與 Agent Skill 預覽版。
 
 - Codex：每 60 秒向 App Server 查詢最新額度，不開新對話、不呼叫模型。

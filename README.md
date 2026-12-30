@@ -4,6 +4,8 @@
 
 [**See how it works**](https://weitsenyuu.github.io/codex-claude-quota-keeper/?lang=en) · [繁體中文](README.zh-TW.md) · Python CLI · Agent Skill · MIT
 
+[![Illustration with example figures: the 5-hour and weekly usage of Codex and Claude Code, then a reset due at 14:00 that arrives at 11:20 and is flagged as a possible early reset.](docs/demo.gif)](https://weitsenyuu.github.io/codex-claude-quota-keeper/?lang=en)
+
 Quota Keeper monitors the 5-hour and weekly rate limits of OpenAI Codex and Claude Code, detects possible unexpected resets, and optionally sends one small request to start a new usage window. It runs locally, with no dashboard, additional dependencies, credential collection or API key setup.
 
 > **v0.1 preview:** Live quota lookup for both providers works on the tested macOS CLIs. Auto-wake was tested with simulated resets; the standalone release still needs real reset validation. Claude’s `/usage` adapter and Linux support have compatibility limitations.
