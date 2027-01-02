@@ -2,7 +2,7 @@
 
 [**看介紹網站**](https://weitsenyuu.github.io/codex-claude-quota-keeper/) · [English README](README.md)
 
-[![示意動畫：先看兩家的 5 小時和一週用量，接著原定 14:00 的重置在 11:20 提前發生，工具標出可能提前重置。](docs/demo.zh-TW.gif)](https://weitsenyuu.github.io/codex-claude-quota-keeper/)
+[![示意數字：光圈顯示 Codex 剩 7%，預定 14:00 重置，11:20 就回到 100%。接著是用量提前歸零的圖，以及送出前要全部通過的四項檢查。](docs/demo.zh-TW.gif)](https://weitsenyuu.github.io/codex-claude-quota-keeper/)
 
 讓 Codex / Claude Code 的訂閱額度不再只能靠手動查看。這是獨立的 CLI 與 Agent Skill 預覽版。
 
